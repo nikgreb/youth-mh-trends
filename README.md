@@ -20,8 +20,8 @@ data/manual/us_mtf/       Nik Greb's hand-cleaned MTF files (not in git, read-on
 data/processed/<source>.csv   one tidy file per source, shared layout below
 data/combined/trends_long.csv everything stacked
 pipelines/<source>/       the script that turns raw files into the processed file
-analysis/change_table.py  the standard change table; rules in analysis/settings.yaml
-analysis/patterns.py      pattern labels (DRAFT rules)
+analysis/change_table.R   the standard change table; rules in analysis/settings.yaml
+analysis/patterns.R       pattern labels (DRAFT rules)
 outputs/<source>/         change tables, pattern labels, graphs
 docs/                     methods, audits, changelog
 tests/                    schema checks and "reproduces the published numbers" checks
@@ -36,7 +36,7 @@ country,source_id,outcome_id,level,sex,age_group,year,value,unit,ci_low,ci_high,
 ## Rebuilding
 
 1. Copy `paths.example.yaml` to `paths.local.yaml` and point it at the large raw files.
-2. `pip install pandas pyyaml matplotlib pytest`
+2. In R: `install.packages(c("data.table", "yaml", "ggplot2", "scales", "testthat"))`
 3. `./run_all.sh`
 
 To change a baseline (for example 2010 to 2008-10), edit `analysis/settings.yaml` and rerun.
