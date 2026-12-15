@@ -1,0 +1,27 @@
+# Change-table settings per source. Change the baseline here and rerun analysis/change_table.py.
+us_mtf:
+  age_group: grades_8_10_12_mean
+  baseline: [2008, 2010]        # mean of every survey year in this range
+  peak_from: 2015               # peak (or trough) searched from here to the last year
+  last_year: 2025
+  improvement_margin: 0.03      # "improved" = last year more than 3% better than the peak
+  no_improvement_ref: 2020      # if not improved, change is measured from this year instead
+  closest_from: 2010            # earliest year searched for "closest earlier year"
+  levels: {"2019": [2019, 2019], "2020-21": [2020, 2021], "2023-2025": [2023, 2025]}
+  decimals: 2
+  total_change_decimals: 0
+  better_when_higher: [self_satisfaction, enjoy_risk]
+  order: [depressive_symptoms, short_sleep, self_satisfaction, loneliness, meaninglessness, uselessness, no_chance_success, enjoy_risk, difficulty_concentrating]
+us_yrbs:
+  age_group: grades_9_12
+  baseline: [2009, 2011]
+  peak_from: 2015
+  last_year: 2025
+  improvement_margin: 0.03
+  no_improvement_ref: 2021
+  closest_from: 2009
+  levels: {"2019": [2019, 2019], "2021": [2021, 2021], "2023-25": [2023, 2025]}
+  decimals: 1
+  total_change_decimals: 1
+  better_when_higher: []
+  order: [persistent_sadness, suicidal_ideation, suicide_plan, suicide_attempt]

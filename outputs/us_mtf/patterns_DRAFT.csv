@@ -1,0 +1,65 @@
+source_id,outcome_id,sex,age_group,last_year,pattern
+us_mtf,depressive_symptoms,F,grade_10,2025,beyond COVID recovery
+us_mtf,depressive_symptoms,F,grade_12,2025,partial COVID recovery
+us_mtf,depressive_symptoms,F,grade_8,2025,full COVID recovery
+us_mtf,depressive_symptoms,F,grades_8_10_12_mean,2025,partial COVID recovery
+us_mtf,depressive_symptoms,M,grade_10,2025,beyond COVID recovery
+us_mtf,depressive_symptoms,M,grade_12,2025,partial COVID recovery
+us_mtf,depressive_symptoms,M,grade_8,2025,partial COVID recovery
+us_mtf,depressive_symptoms,M,grades_8_10_12_mean,2025,partial COVID recovery
+us_mtf,difficulty_concentrating,F,grade_12,2025,worsening
+us_mtf,difficulty_concentrating,F,grades_8_10_12_mean,2025,worsening
+us_mtf,difficulty_concentrating,M,grade_12,2025,partial COVID recovery
+us_mtf,difficulty_concentrating,M,grades_8_10_12_mean,2025,partial COVID recovery
+us_mtf,enjoy_risk,F,grade_10,2025,partial COVID recovery
+us_mtf,enjoy_risk,F,grade_12,2025,worsening
+us_mtf,enjoy_risk,F,grade_8,2025,plateauing
+us_mtf,enjoy_risk,F,grades_8_10_12_mean,2025,worsening
+us_mtf,enjoy_risk,M,grade_10,2025,plateauing
+us_mtf,enjoy_risk,M,grade_12,2025,partial COVID recovery
+us_mtf,enjoy_risk,M,grade_8,2025,plateauing
+us_mtf,enjoy_risk,M,grades_8_10_12_mean,2025,plateauing
+us_mtf,loneliness,F,grade_10,2025,full COVID recovery
+us_mtf,loneliness,F,grade_12,2025,full COVID recovery
+us_mtf,loneliness,F,grade_8,2025,partial COVID recovery
+us_mtf,loneliness,F,grades_8_10_12_mean,2025,full COVID recovery
+us_mtf,loneliness,M,grade_10,2025,beyond COVID recovery
+us_mtf,loneliness,M,grade_12,2025,beyond COVID recovery
+us_mtf,loneliness,M,grade_8,2025,beyond COVID recovery
+us_mtf,loneliness,M,grades_8_10_12_mean,2025,beyond COVID recovery
+us_mtf,meaninglessness,F,grade_10,2025,beyond COVID recovery
+us_mtf,meaninglessness,F,grade_12,2025,partial COVID recovery
+us_mtf,meaninglessness,F,grade_8,2025,full COVID recovery
+us_mtf,meaninglessness,F,grades_8_10_12_mean,2025,full COVID recovery
+us_mtf,meaninglessness,M,grade_10,2025,beyond COVID recovery
+us_mtf,meaninglessness,M,grade_12,2025,beyond COVID recovery
+us_mtf,meaninglessness,M,grade_8,2025,full COVID recovery
+us_mtf,meaninglessness,M,grades_8_10_12_mean,2025,beyond COVID recovery
+us_mtf,no_chance_success,F,grade_12,2025,plateauing
+us_mtf,no_chance_success,F,grades_8_10_12_mean,2025,plateauing
+us_mtf,no_chance_success,M,grade_12,2025,beyond COVID recovery
+us_mtf,no_chance_success,M,grades_8_10_12_mean,2025,beyond COVID recovery
+us_mtf,self_satisfaction,F,grade_10,2025,full COVID recovery
+us_mtf,self_satisfaction,F,grade_12,2025,full COVID recovery
+us_mtf,self_satisfaction,F,grade_8,2025,partial COVID recovery
+us_mtf,self_satisfaction,F,grades_8_10_12_mean,2025,full COVID recovery
+us_mtf,self_satisfaction,M,grade_10,2025,partial COVID recovery
+us_mtf,self_satisfaction,M,grade_12,2025,partial COVID recovery
+us_mtf,self_satisfaction,M,grade_8,2025,worsening
+us_mtf,self_satisfaction,M,grades_8_10_12_mean,2025,worsening
+us_mtf,short_sleep,F,grade_10,2025,beyond COVID recovery
+us_mtf,short_sleep,F,grade_12,2025,beyond COVID recovery
+us_mtf,short_sleep,F,grade_8,2025,partial COVID recovery
+us_mtf,short_sleep,F,grades_8_10_12_mean,2025,full COVID recovery
+us_mtf,short_sleep,M,grade_10,2025,beyond COVID recovery
+us_mtf,short_sleep,M,grade_12,2025,worsening
+us_mtf,short_sleep,M,grade_8,2025,partial COVID recovery
+us_mtf,short_sleep,M,grades_8_10_12_mean,2025,partial COVID recovery
+us_mtf,uselessness,F,grade_10,2025,beyond COVID recovery
+us_mtf,uselessness,F,grade_12,2025,full COVID recovery
+us_mtf,uselessness,F,grade_8,2025,partial COVID recovery
+us_mtf,uselessness,F,grades_8_10_12_mean,2025,beyond COVID recovery
+us_mtf,uselessness,M,grade_10,2025,beyond COVID recovery
+us_mtf,uselessness,M,grade_12,2025,beyond COVID recovery
+us_mtf,uselessness,M,grade_8,2025,worsening
+us_mtf,uselessness,M,grades_8_10_12_mean,2025,beyond COVID recovery

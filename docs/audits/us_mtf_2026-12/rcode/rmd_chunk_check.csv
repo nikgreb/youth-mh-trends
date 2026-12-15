@@ -1,0 +1,82 @@
+file,line,chunk,flag,var,grade,unlisted_values,years_affected,worst,status
+The Anxious Generation MTF  Graphs.Rmd,55,ch2_graphs_12th,friends12th_flag,DALY_VIST_W/FRDS,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,150,ch2_graphs_10th,friends10th_flag,DALY_VIST_W/FRDS,10th,{'<blank>': np.int64(9518)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,246,ch2_graphs_8th,friends8th_flag,DALY_VIST_W/FRDS,8th,{'<blank>': np.int64(9049)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,346,ch2_graphs_12th,go_out_12th_flag,#X/AV_WK_GO_OUT,12th,{'Less than 1': np.int64(12545)},50.0,"2021: 27%, 2022: 25%, 2023: 23%, 2024: 23%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,449,ch4_graphs_12th,ever_drink_flag,EVER_DRINK,12th,{'<blank>': np.int64(5352)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,526,ch4_graphs_12th,ever_drink_flag,EVER_DRINK,12th,{'<blank>': np.int64(4981)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,647,ch4_graphs_12th,license_flag,DNT_HV DRVR_LCNS,12th,{'<blank>': np.int64(1179)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,715,ch4_graphs_12th,license_flag,DNT_HV DRVR_LCNS,12th,{'<blank>': np.int64(1120)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,812,ch4_graphs_12th,work_flag,HRS/W_WRK_SCHYR,12th,{'<blank>': np.int64(34324)},49.0,"2010: 42%, 2014: 42%, 2019: 42%, 2013: 42%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,877,ch4_graphs_12th,work_flag,HRS/W_WRK_SCHYR,12th,{'<blank>': np.int64(33394)},49.0,"2010: 42%, 2013: 42%, 2014: 41%, 2019: 41%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,978,ch5_graphs_12th,sleep_12th_flag,OFTN_7HRS_SLEEP,12th,{'<blank>': np.int64(10349)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1074,ch5_graphs_10th,sleep_10th_flag,OFTN_7HRS_SLEEP,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1173,ch5_graphs_8th,sleep_8th_flag,OFTN_7HRS_SLEEP,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1276,ch6_graphs_12th,weeklySMU_12th_flag,HR/W_SOCIAL_NETWORK,12th,{'<blank>': np.int64(110837)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1337,ch6_graphs_10th,weeklySMU_10th_flag,#HR/W_SOCIAL_NETWORK,10th,"{'<blank>': np.int64(154819), 'Less Than 1 Hr': np.int64(2711)}",5.0,"2013: 28%, 2015: 23%, 2014: 22%, 2016: 20%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,1396,ch6_graphs_8th,weeklySMU_8th_flag,#HR/W_SOCIAL_NETWORK,8th,"{'<blank>': np.int64(163882), 'Less Than 1 Hr': np.int64(3300)}",5.0,"2013: 38%, 2014: 32%, 2015: 30%, 2016: 29%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,1457,ch6_graphs_12th,dailySMU_12th_flag,HRS/DAY_SOCIAL/NETW,12th,{'<blank>': np.int64(109880)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1516,ch6_graphs_12th,weeklyInternet_12th_flag,HR/W_INTERNET_S,12th,{'<blank>': np.int64(94786)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1577,ch6_graphs_12th,satisfied_12th_flag,,,,,,not auto-checked (multi-variable flag)
+The Anxious Generation MTF  Graphs.Rmd,1637,ch6_graphs_12th,satisfied_12th_flag,SATISFD_W_MYSELF,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1732,ch6_graphs_10th,satisfied_10th_flag,SATISFD_W_MYSELF,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1828,ch6_graphs_8th,satisfied_8th_flag,SATISFD_W_MYSELF,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,1927,ch6_graphs_12th,have_friends_12th_flag,USLY_FRDS_BE_WITH,12th,{'<blank>': np.int64(3193)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2022,ch6_graphs_10th,have_friends_10th_flag,USLY_FRDS_BE_WTH,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2120,ch6_graphs_8th,have_friends_8th_flag,USLY_FRDS_BE_WTH,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2219,ch6_graphs_12th,loneliness_12th_flag,OFTN_FEEL_LONELY,12th,{'<blank>': np.int64(3193)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2315,ch6_graphs_10th,loneliness_10th_flag,OFTN_FEEL_LONELY,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2412,ch6_graphs_8th,loneliness_8th_flag,OFTN_FEEL_LONELY,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2514,ch7_graphs_12th,no_chance_12th_flag,PPL_LK_ME_-CHANC,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2612,ch7_graphs_12th,risk_12th_flag,LIKE_RISK_SOME_X,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2709,ch7_graphs_10th,risk_10th_flag,LIKE_RISK_SOME_X,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2806,ch7_graphs_8th,risk_8th_flag,LIKE_RISK_SOME_X,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,2905,ch7_graphs_12th,useless_12th_flag,MY_LIFE_NT_USEFL,12th,{'<blank>': np.int64(3193)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3001,ch7_graphs_10th,useless_10th_flag,MY_LIFE_NT_USEFL,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3098,ch7_graphs_8th,useless_8th_flag,MY_LIFE_NT_USEFL,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3197,ch7_graphs_12th,meaningless_12th_flag,LIFE_MEANINGLESS,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3293,ch7_graphs_10th,meaningless_10th_flag,LIFE_MEANINGLESS,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3390,ch7_graphs_8th,meaningless_8th_flag,LIFE_MEANINGLESS,8th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3493,rel_imp_gen_12th,rel_imp_gen_12th_flag,RLGN_IMP_R'S_LF,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3595,rel_imp_ideo_12th,rel_imp_ideo_12th_flag,RLGN_IMP_R'S_LF,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3701,rel_imp_gen_ideo_12th,rel_imp_gen_ideo_12th_flag,RLGN_IMP_R'S_LF,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3805,never_attend_rel_gen_12th,never_attend_rel_gen_12th_flag,R'ATTND_REL_SVC,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,3907,never_attend_rel_ideo_12th,never_attend_rel_ideo_12th_flag,R'ATTND_REL_SVC,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,4013,never_attend_rel_gen_ideo_12th,never_attend_rel_gen_ideo_12th_flag,R'ATTND_REL_SVC,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,4115,self_der_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,4270,self_der_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,4426,self_der_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,4582,self_der_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,4739,self_der_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,4901,doctor_gen_12th,doctor_gen_12th_flag,#X/12M_DOC-PSY,12th,"{'<blank>': np.int64(90840), '3 Times': np.int64(429), '4 or More Times': np.int64(349)}",46.0,"1985: 95%, 1991: 95%, 1989: 95%, 1986: 95%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,5000,doctor_ideo_12th,doctor_ideo_12th_flag,,,,,,not auto-checked (multi-variable flag)
+The Anxious Generation MTF  Graphs.Rmd,5103,doctor_gen_ideo_12th,doctor_gen_ideo_12th_flag,,,,,,not auto-checked (multi-variable flag)
+The Anxious Generation MTF  Graphs.Rmd,5206,meaningless_relImp_12th,meaningless_relImp_12th_flag,,,,,,not auto-checked (multi-variable flag)
+The Anxious Generation MTF  Graphs.Rmd,5307,meaningless_ideo_relImp_12th,meaningless_ideo_relImp_12th_flag,,,,,,not auto-checked (multi-variable flag)
+The Anxious Generation MTF  Graphs.Rmd,5418,other_graphs_12th,meaningless_12th_flag,LIFE_MEANINGLESS,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,5505,depression_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,5656,depression_10th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,5808,depression_8th,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,5961,depression_12th_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,6140,depression_10th_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,6320,depression_8th_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,6500,depression_12th_pol_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+The Anxious Generation MTF  Graphs.Rmd,6686,diff_think_gen_12th,diff_think_gen_12th_flag,#DA DFCT THINK,12th,{'<blank>': np.int64(62945)},44.0,"2022: 59%, 2021: 57%, 2016: 55%, 2015: 55%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+The Anxious Generation MTF  Graphs.Rmd,6789,school_graphs_12th,likes_school_12th_flag,LSTYR/ENJOY_SCHL,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,6886,school_graphs_12th,hates_school_12th_flag,LSTYR/HATE_SCHL,12th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,6985,leftout_graphs_12th,leftout_12th_flag,OFTN_FL_LEFT_OUT,12th,{'<blank>': np.int64(3193)},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,7081,leftout_graphs_10th,leftout_10th_flag,OFTN_FL_LEFT_OUT,10th,{},0.0,,ok
+The Anxious Generation MTF  Graphs.Rmd,7178,leftout_graphs_8th,leftout_8th_flag,OFTN_FL_LEFT_OUT,8th,{},0.0,,ok
+MTF_Trends_Data.Rmd,81,depression_12th,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,232,depression_10th,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,384,depression_8th,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,537,depression_12th_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,716,depression_10th_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,896,depression_8th_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,1076,depression_12th_pol_sex,,,,,,,not auto-checked (multi-item or numeric scale)
+MTF_Trends_Data.Rmd,1269,diff_think_12th,diff_think_12th_flag,#DA DFCT THINK,12th,{'<blank>': np.int64(65210)},44.0,"2022: 58%, 2021: 56%, 2015: 55%, 2016: 55%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+MTF_Trends_Data.Rmd,1341,diff_think_gen_12th,diff_think_gen_12th_flag,#DA DFCT THINK,12th,{'<blank>': np.int64(62945)},44.0,"2022: 59%, 2021: 57%, 2016: 55%, 2015: 55%",DENOMINATOR INCLUDES UNFLAGGED ROWS
+MTF_Trends_Data.Rmd,1443,lonely_12th,loneliness_12th_flag,OFTN_FEEL_LONELY,12th,{'<blank>': np.int64(3322)},0.0,,ok
+MTF_Trends_Data.Rmd,1531,ch6_graphs_12th,loneliness_12th_flag,OFTN_FEEL_LONELY,12th,{'<blank>': np.int64(3193)},0.0,,ok
+MTF_Trends_Data.Rmd,1629,ch6_graphs_10th,loneliness_10th_flag,OFTN_FEEL_LONELY,10th,{},0.0,,ok
+MTF_Trends_Data.Rmd,1728,ch6_graphs_8th,loneliness_8th_flag,OFTN_FEEL_LONELY,8th,{},0.0,,ok

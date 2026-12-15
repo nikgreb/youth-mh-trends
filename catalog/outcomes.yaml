@@ -1,0 +1,60 @@
+# Outcome dictionary. level: L1 fatal suicide; L2 clinical disorders, self-harm, suicidal ideation; L3 well-being.
+# Add an entry the first time a source reports a new outcome. Wording is per source, because items differ.
+suicide_rate:
+  level: L1
+  label: Suicide rate
+  unit: deaths per 100,000
+depressive_symptoms:   # level L2 assumed; to confirm with Nik
+  level: L2
+  label: Depressive symptoms
+  wording: {us_mtf: "Bentler 6-item scale, mean of 3.0 or more (agree side)"}
+persistent_sadness:
+  level: L2
+  label: Persistent sadness or hopelessness
+  wording: {us_yrbs: "Felt so sad or hopeless almost every day for two weeks or more in a row that they stopped doing some usual activities (past 12 months)"}
+suicidal_ideation:
+  level: L2
+  label: Seriously considered suicide
+  wording: {us_yrbs: "Seriously considered attempting suicide (past 12 months)"}
+suicide_plan:
+  level: L2
+  label: Made a suicide plan
+  wording: {us_yrbs: "Made a plan about how they would attempt suicide (past 12 months)"}
+suicide_attempt:
+  level: L2
+  label: Attempted suicide
+  wording: {us_yrbs: "Attempted suicide one or more times (past 12 months)"}
+short_sleep:
+  level: L3
+  label: Sleep less than 7 hours
+  wording: {us_mtf: "Gets at least 7 hours of sleep: sometimes, seldom or never"}
+self_satisfaction:
+  level: L3
+  label: Satisfied with themselves
+  better_when_higher: true
+  wording: {us_mtf: "\"On the whole, I'm satisfied with myself\": agree or mostly agree"}
+loneliness:
+  level: L3
+  label: Loneliness
+  wording: {us_mtf: "\"A lot of times I feel lonely\": agree or mostly agree"}
+meaninglessness:
+  level: L3
+  label: Life feels meaningless
+  wording: {us_mtf: "\"Life often seems meaningless\": agree or mostly agree"}
+uselessness:
+  level: L3
+  label: Life feels useless
+  wording: {us_mtf: "\"My life is not very useful\": agree or mostly agree"}
+no_chance_success:
+  level: L3
+  label: Not much chance at a successful life
+  wording: {us_mtf: "\"People like me don't have much of a chance at a successful life\": agree or mostly agree"}
+enjoy_risk:
+  level: L3
+  label: Enjoys risk taking
+  better_when_higher: true
+  wording: {us_mtf: "\"I like to take risks sometimes\": agree or mostly agree"}
+difficulty_concentrating:
+  level: L3
+  label: Difficulty thinking or concentrating
+  wording: {us_mtf: "10 or more days in the past 30 (12th grade only)"}

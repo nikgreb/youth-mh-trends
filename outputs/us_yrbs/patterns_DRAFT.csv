@@ -1,0 +1,9 @@
+source_id,outcome_id,sex,age_group,last_year,pattern
+us_yrbs,persistent_sadness,F,grades_9_12,2025,beyond COVID recovery
+us_yrbs,persistent_sadness,M,grades_9_12,2025,beyond COVID recovery
+us_yrbs,suicidal_ideation,F,grades_9_12,2025,beyond COVID recovery
+us_yrbs,suicidal_ideation,M,grades_9_12,2025,beyond COVID recovery
+us_yrbs,suicide_attempt,F,grades_9_12,2025,beyond COVID recovery
+us_yrbs,suicide_attempt,M,grades_9_12,2025,beyond COVID recovery
+us_yrbs,suicide_plan,F,grades_9_12,2025,beyond COVID recovery
+us_yrbs,suicide_plan,M,grades_9_12,2025,beyond COVID recovery

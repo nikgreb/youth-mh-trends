@@ -1,0 +1,588 @@
+# One entry per source. Years and access for entries with verified: false are from the plan
+# and get confirmed when each source is built. status: not started | in progress | done.
+- id: us_mtf
+  name: Monitoring the Future
+  group: Anglosphere
+  coverage: USA
+  levels:
+  - L2
+  - L3
+  outcomes: Depressive symptoms, loneliness, self-satisfaction, meaninglessness, uselessness, sleep, risk taking, difficulty concentrating
+  ages: Grades 8, 10, 12
+  years: 1976-2025 (12th), 1991-2025 (8th/10th), annual
+  access: manual
+  access_note: Nik Greb's hand-cleaned respondent files from ICPSR; kept read-only outside git
+  status: done
+  verified: true
+  pipeline: pipelines/us_mtf
+- id: us_yrbs
+  name: Youth Risk Behavior Survey (CDC)
+  group: Anglosphere
+  coverage: USA
+  levels:
+  - L2
+  outcomes: Persistent sadness or hopelessness, considered suicide, suicide plan, suicide attempt
+  ages: Grades 9-12
+  years: 1991-2025, biennial
+  access: medium
+  access_note: 'Public microdata: CDC combined national file (sadc_2025_national.dat)'
+  status: done
+  verified: true
+  pipeline: pipelines/us_yrbs
+  url: https://www.cdc.gov/yrbs/data/index.html
+- id: xn_who_mortality
+  name: WHO Mortality Database
+  group: Cross-national
+  coverage: All of Europe, Japan, South Korea, Hong Kong (partial)
+  levels:
+  - L1
+  outcomes: Suicide rates (ICD-10 X60–X84) by sex
+  ages: 10–14, 15–19
+  years: 1950s–2023, annual
+  access: medium
+  access_note: public microdata
+  status: not started
+  verified: false
+- id: xn_eurostat_causes_death
+  name: Eurostat causes of death
+  group: Cross-national
+  coverage: EU, EEA, Switzerland, UK to 2019
+  levels:
+  - L1
+  outcomes: Suicide rates by sex
+  ages: 15–19
+  years: 2011–2022, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: xn_hbsc
+  name: HBSC (Health Behaviour in School-aged Children)
+  group: Cross-national
+  coverage: ~45 European countries plus Canada
+  levels:
+  - L3
+  outcomes: Life satisfaction, feeling low, nervous, irritable, sleep difficulty, loneliness, body image
+  ages: 11, 13, 15
+  years: 2002–2022 every 4 years; 2025/26 cycle pending
+  access: medium
+  access_note: public microdata
+  status: not started
+  verified: false
+- id: xn_pisa
+  name: PISA student questionnaire
+  group: Cross-national
+  coverage: Europe, Japan, Korea, Taiwan, Hong Kong, Macao, parts of China
+  levels:
+  - L3
+  outcomes: Life satisfaction, school belonging, loneliness at school, feeling sad or anxious
+  ages: '15'
+  years: 2003–2025 (belonging); 2015–2025 (life satisfaction)
+  access: medium
+  access_note: public microdata
+  status: not started
+  verified: false
+- id: xn_eurostat_ehis
+  name: Eurostat EHIS
+  group: Cross-national
+  coverage: EU
+  levels:
+  - L2
+  outcomes: Current depressive symptoms (PHQ-8)
+  ages: 15–24
+  years: 2014, 2019, 2025
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: xn_gbd
+  name: Global Burden of Disease
+  group: Cross-national
+  coverage: All countries
+  levels:
+  - L2
+  outcomes: Modelled depression and anxiety prevalence
+  ages: 10–14, 15–19
+  years: 1990–2023
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: fin_school_health_promotion
+  name: School Health Promotion Study (THL)
+  group: 'Europe: country sources'
+  coverage: Finland
+  levels:
+  - L2
+  - L3
+  outcomes: Anxiety (GAD-7), depressive mood, loneliness, suicidal thoughts
+  ages: Grades 4–5, 8–9, upper secondary
+  years: 2000s–2025, biennial
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: nor_ungdata
+  name: Ungdata
+  group: 'Europe: country sources'
+  coverage: Norway
+  levels:
+  - L3
+  outcomes: Depressive symptoms, loneliness, life satisfaction, worries
+  ages: 13–19
+  years: 2010–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: nor_norwegian_patient_prescription
+  name: Norwegian Patient and Prescription Registers (FHI)
+  group: 'Europe: country sources'
+  coverage: Norway
+  levels:
+  - L2
+  outcomes: Diagnosed depression and anxiety, antidepressant use, self-harm
+  ages: 10–19
+  years: 2008–2025
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: swe_socialstyrelsen_database
+  name: Socialstyrelsen statistical database
+  group: 'Europe: country sources'
+  coverage: Sweden
+  levels:
+  - L1
+  - L2
+  outcomes: Psychiatric diagnoses, antidepressant use, self-harm inpatient care, suicide
+  ages: 10–17, 18–24
+  years: 2006–2024
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: swe_skolbarns_halsovanor
+  name: Skolbarns hälsovanor (Public Health Agency)
+  group: 'Europe: country sources'
+  coverage: Sweden
+  levels:
+  - L3
+  outcomes: Psychosomatic complaints, life satisfaction
+  ages: 11, 13, 15
+  years: 1985–2022, extra national waves
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: dnk_esundhed_danish_registers
+  name: eSundhed and Danish registers
+  group: 'Europe: country sources'
+  coverage: Denmark
+  levels:
+  - L2
+  outcomes: Psychiatric contacts, antidepressant use
+  ages: 10–19
+  years: 2000s–2024
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: isl_youth_iceland
+  name: Youth in Iceland (ICSRA)
+  group: 'Europe: country sources'
+  coverage: Iceland
+  levels:
+  - L3
+  outcomes: Depressed mood, anxiety, life satisfaction
+  ages: 13–16
+  years: 1997–2024
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: irl_self_harm_registry
+  name: National Self-Harm Registry
+  group: 'Europe: country sources'
+  coverage: Ireland
+  levels:
+  - L2
+  outcomes: Hospital-presenting self-harm
+  ages: 10–14, 15–19
+  years: 2003–2024, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: fra_oscour_ed_surveillance
+  name: Oscour ED surveillance (Santé publique France)
+  group: 'Europe: country sources'
+  coverage: France
+  levels:
+  - L2
+  outcomes: ED visits for self-harm, suicidal ideation, mood disorders
+  ages: 11–17
+  years: 2010–2025, weekly
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: nld_cbs_trimbos_youth
+  name: CBS and Trimbos youth health monitors
+  group: 'Europe: country sources'
+  coverage: Netherlands
+  levels:
+  - L1
+  - L3
+  outcomes: Suicide, psychological distress, life satisfaction
+  ages: 12–25
+  years: 2000s–2024
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: deu_copsy_bella_studies
+  name: COPSY and BELLA studies
+  group: 'Europe: country sources'
+  coverage: Germany
+  levels:
+  - L3
+  outcomes: Health-related quality of life, anxiety, depressive symptoms
+  ages: 7–17
+  years: 2003–2024
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: deu_dak_child_youth
+  name: DAK Child and Youth Report (insurance claims)
+  group: 'Europe: country sources'
+  coverage: Germany
+  levels:
+  - L2
+  outcomes: Diagnosed depression, anxiety, eating disorders
+  ages: 10–17
+  years: 2017–2024, annual
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: kor_kyrbs
+  name: Korea Youth Risk Behavior Survey (KDCA)
+  group: East Asia
+  coverage: South Korea
+  levels:
+  - L2
+  - L3
+  outcomes: Persistent sadness, suicidal ideation, plans, attempts, stress, sleep, loneliness
+  ages: Grades 7–12
+  years: 2005–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: kor_kosis_cause_death
+  name: Statistics Korea cause-of-death (KOSIS)
+  group: East Asia
+  coverage: South Korea
+  levels:
+  - L1
+  outcomes: Suicide rates by sex
+  ages: 10–14, 15–19
+  years: 1983–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: kor_hira_nhis_claims
+  name: HIRA and NHIS claims
+  group: East Asia
+  coverage: South Korea
+  levels:
+  - L2
+  outcomes: Diagnosed depression and anxiety
+  ages: 10–19
+  years: 2010–2025
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: kor_kcyps
+  name: Korean Children and Youth Panel Survey (NYPI)
+  group: East Asia
+  coverage: South Korea
+  levels:
+  - L3
+  outcomes: Depressive symptoms, life satisfaction
+  ages: 10–18
+  years: 2010–2024
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: jpn_vital_statistics
+  name: Vital statistics (e-Stat)
+  group: East Asia
+  coverage: Japan
+  levels:
+  - L1
+  outcomes: Suicide rates by sex
+  ages: 10–14, 15–19
+  years: 1950–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: jpn_suicide_school_level
+  name: Suicide statistics by school level (NPA, MHLW)
+  group: East Asia
+  coverage: Japan
+  levels:
+  - L1
+  outcomes: Suicide counts for elementary, middle and high school students
+  ages: School ages
+  years: 1980–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: jpn_student_problem_behaviour
+  name: Survey on student problem behaviour (MEXT)
+  group: East Asia
+  coverage: Japan
+  levels:
+  - L2
+  outcomes: School refusal, bullying, school-reported suicides
+  ages: School ages
+  years: 1990s–2024, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: jpn_patient
+  name: Patient Survey (MHLW)
+  group: East Asia
+  coverage: Japan
+  levels:
+  - L2
+  outcomes: Treated mood and anxiety disorders
+  ages: 10–19
+  years: 1996–2023, every 3 years
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: jpn_cabinet_office_youth
+  name: Cabinet Office youth attitudes surveys
+  group: East Asia
+  coverage: Japan
+  levels:
+  - L3
+  outcomes: Self-satisfaction, sadness, worry, international comparison
+  ages: 13–29
+  years: 2013, 2018, 2023
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: twn_mohw_cause_death
+  name: MOHW cause-of-death statistics
+  group: East Asia
+  coverage: Taiwan
+  levels:
+  - L1
+  outcomes: Suicide rates by sex
+  ages: 10–14, 15–19
+  years: 1990s–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: twn_youth_health_behaviour
+  name: National youth health behaviour survey (HPA)
+  group: East Asia
+  coverage: Taiwan
+  levels:
+  - L2
+  - L3
+  outcomes: Sadness, suicidal ideation (to confirm which items exist)
+  ages: Middle and high school
+  years: To confirm
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: hkg_hku_centre_suicide
+  name: HKU Centre for Suicide Research and Prevention
+  group: East Asia
+  coverage: Hong Kong
+  levels:
+  - L1
+  outcomes: Youth suicide rates
+  ages: 10–19
+  years: 1990s–2024
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: chn_health_yearbook
+  name: China Health Statistics Yearbook
+  group: East Asia
+  coverage: China
+  levels:
+  - L1
+  outcomes: Suicide rates, urban and rural
+  ages: 10–14, 15–19
+  years: 2002–2022
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: chn_cfps
+  name: China Family Panel Studies
+  group: East Asia
+  coverage: China
+  levels:
+  - L3
+  outcomes: Depressive symptoms (CES-D), life satisfaction
+  ages: 10–15
+  years: 2010–2022, biennial
+  access: medium
+  access_note: public microdata
+  status: not started
+  verified: false
+- id: gbr_ons_suicides_england
+  name: ONS suicides in England and Wales
+  group: Anglosphere remainder
+  coverage: UK
+  levels:
+  - L1
+  outcomes: Suicide rates by sex
+  ages: 10–14, 15–19
+  years: 1981–2024, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: gbr_mhcyp
+  name: Mental Health of Children and Young People survey (NHS England)
+  group: Anglosphere remainder
+  coverage: UK
+  levels:
+  - L2
+  outcomes: Probable mental disorder, eating problems
+  ages: 8–16, 17–19, 20–25
+  years: 2017, 2020–2023
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: gbr_self_harm_admissions
+  name: Hospital admissions for self-harm (OHID Fingertips)
+  group: Anglosphere remainder
+  coverage: UK
+  levels:
+  - L2
+  outcomes: Self-harm admissions
+  ages: 10–14, 15–19
+  years: 2011–2024, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: gbr_good_childhood_report
+  name: Good Childhood Report and Understanding Society youth panel
+  group: Anglosphere remainder
+  coverage: UK
+  levels:
+  - L3
+  outcomes: Life satisfaction, happiness, SDQ
+  ages: 10–17
+  years: 2009–2024
+  access: high
+  access_note: restricted or manual
+  status: not started
+  verified: false
+- id: can_canada_deaths_cihi
+  name: Statistics Canada deaths and CIHI hospitalizations
+  group: Anglosphere remainder
+  coverage: Canada
+  levels:
+  - L1
+  - L2
+  outcomes: Suicide, self-harm hospitalizations
+  ages: 10–19
+  years: 2000s–2024
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: can_canadian_community_health
+  name: Canadian Community Health Survey
+  group: Anglosphere remainder
+  coverage: Canada
+  levels:
+  - L2
+  - L3
+  outcomes: Self-rated mental health, mood and anxiety disorders
+  ages: 12–17
+  years: 2003–2024
+  access: medium
+  access_note: public microdata
+  status: not started
+  verified: false
+- id: aus_abs_causes_death
+  name: ABS causes of death and AIHW self-harm hospitalisations
+  group: Anglosphere remainder
+  coverage: Australia
+  levels:
+  - L1
+  - L2
+  outcomes: Suicide, self-harm hospitalisations
+  ages: 10–14, 15–19
+  years: 2008–2024, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: aus_mission_australia_youth
+  name: Mission Australia Youth Survey
+  group: Anglosphere remainder
+  coverage: Australia
+  levels:
+  - L3
+  outcomes: Psychological distress (K6), top concerns
+  ages: 15–19
+  years: 2012–2025, annual
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: nzl_suicide_self_harm
+  name: Health New Zealand suicide and self-harm data
+  group: Anglosphere remainder
+  coverage: New Zealand
+  levels:
+  - L1
+  - L2
+  outcomes: Suicide, self-harm hospitalisations
+  ages: 10–19
+  years: 2000s–2024
+  access: low
+  access_note: trend tables published
+  status: not started
+  verified: false
+- id: nzl_health_survey_youth2000
+  name: New Zealand Health Survey and Youth2000
+  group: Anglosphere remainder
+  coverage: New Zealand
+  levels:
+  - L2
+  - L3
+  outcomes: Psychological distress, depressive symptoms
+  ages: 15–24; secondary students
+  years: 2001–2025
+  access: medium
+  access_note: public microdata
+  status: not started
+  verified: false

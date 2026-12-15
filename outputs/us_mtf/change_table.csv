@@ -1,0 +1,19 @@
+outcome_id,Sex,Improvements started? When?,Earlier year with the closest rate to 2025,% change 2008-10 to 2019,% change peak to 2025,Abs change 2008-10 to 2019,Abs change peak to 2025,% change 2008-10 to 2025,2008-10,2019,2020-21,2023-2025
+depressive_symptoms,Girls,"Yes, peaked in 2021",2019,+89.0%,-20.8%,+14.3pp,-8.4pp,+98%,16.01,30.26,36.72,32.53
+depressive_symptoms,Boys,"Yes, peaked in 2021",2020,+50.1%,-12.5%,+7.5pp,-3.4pp,+58%,14.93,22.41,24.89,24.44
+short_sleep,Girls,"Yes, peaked in 2022",2019,+24.7%,-11.0%,+9.9pp,-6.1pp,+24%,39.99,49.87,51.58,49.74
+short_sleep,Boys,"Yes, peaked in 2022",2021,+30.5%,-4.9%,+9.9pp,-2.2pp,+35%,32.44,42.33,42.43,44.38
+self_satisfaction,Girls,"Yes, troughed in 2021",2019,-25.9%,+20.8%,-19.7pp,+9.5pp,-27%,75.76,56.11,49.12,53.63
+self_satisfaction,Boys,No,--,-18.7%,-3.5%,-14.4pp,-2.0pp,-30%,77.10,62.69,54.58,54.27
+loneliness,Girls,"Yes, peaked in 2021",2019,+51.4%,-18.0%,+14.3pp,-9.2pp,+51%,27.74,42.01,47.61,42.54
+loneliness,Boys,"Yes, peaked in 2021",2017,+63.0%,-22.0%,+11.8pp,-7.3pp,+38%,18.71,30.49,31.88,27.00
+meaninglessness,Girls,"Yes, peaked in 2021",2018,+54.4%,-19.7%,+10.3pp,-7.0pp,+50%,18.94,29.23,32.57,27.93
+meaninglessness,Boys,"Yes, peaked in 2022",2017,+32.5%,-18.9%,+5.3pp,-4.6pp,+20%,16.26,21.55,22.77,20.56
+uselessness,Girls,"Yes, peaked in 2021",2017,+68.9%,-25.7%,+8.8pp,-7.1pp,+60%,12.75,21.53,25.86,21.09
+uselessness,Boys,"Yes, peaked in 2020",2019,+45.2%,-18.3%,+5.2pp,-3.6pp,+40%,11.41,16.57,18.48,15.39
+no_chance_success,Girls,No,--,+69.1%,+11.3%,+4.1pp,+1.3pp,+118%,6.00,10.14,11.55,12.40
+no_chance_success,Boys,"Yes, peaked in 2019",2015,+59.5%,-21.7%,+5.7pp,-3.3pp,+25%,9.60,15.32,13.22,11.83
+enjoy_risk,Girls,No,--,-13.9%,-18.9%,-5.5pp,-6.2pp,-33%,39.66,34.15,33.19,28.52
+enjoy_risk,Boys,No,--,-18.1%,-11.1%,-9.8pp,-4.6pp,-32%,54.01,44.25,38.80,37.03
+difficulty_concentrating,Girls,No,--,+52.5%,+55.8%,+5.8pp,+8.2pp,+107%,11.09,16.91,16.26,19.45
+difficulty_concentrating,Boys,"Yes, peaked in 2020",2016,+4.2%,-35.4%,+0.3pp,-4.7pp,+9%,7.90,8.24,11.57,8.61

@@ -1,0 +1,4 @@
+# Copy to paths.local.yaml and point at where the large files live on your machine.
+raw: data/raw
+mtf_12: data/manual/us_mtf/12th
+mtf_810: data/manual/us_mtf/8th_10th

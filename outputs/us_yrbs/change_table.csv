@@ -1,0 +1,9 @@
+outcome_id,Sex,Improvements started? When?,Earlier year with the closest rate to 2025,% change 2009-11 to 2019,% change peak to 2025,Abs change 2009-11 to 2019,Abs change peak to 2025,% change 2009-11 to 2025,2009-11,2019,2021,2023-25
+persistent_sadness,Girls,"Yes, peaked in 2021",2017,+33.7%,-23.3%,+11.8pp,-13.2pp,+24.4%,34.9,46.6,56.6,48.0
+persistent_sadness,Boys,"Yes, peaked in 2021",2011,+32.2%,-16.3%,+6.5pp,-4.7pp,+17.9%,20.3,26.8,28.6,25.8
+suicidal_ideation,Girls,"Yes, peaked in 2021",2009,+31.3%,-39.3%,+5.7pp,-11.8pp,-0.7%,18.3,24.1,30.0,22.6
+suicidal_ideation,Boys,"Yes, peaked in 2021",2009,+15.8%,-23.1%,+1.8pp,-3.3pp,-4.2%,11.5,13.3,14.3,12.5
+suicide_plan,Girls,"Yes, peaked in 2021",2011,+41.7%,-34.9%,+5.9pp,-8.2pp,+9.1%,14.1,19.9,23.6,18.3
+suicide_plan,Boys,"Yes, peaked in 2023",2015,+16.9%,-16.7%,+1.6pp,-2.0pp,+1.7%,9.7,11.3,11.6,10.8
+suicide_attempt,Girls,"Yes, peaked in 2021",2009,+23.9%,-41.0%,+2.1pp,-5.5pp,-12.0%,8.9,11.0,13.3,10.2
+suicide_attempt,Boys,"Yes, peaked in 2019",2017,+27.7%,-25.5%,+1.4pp,-1.7pp,-4.9%,5.2,6.6,6.6,5.7
