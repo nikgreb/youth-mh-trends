@@ -10,6 +10,8 @@ Outcomes are grouped in three levels, all equally important:
 
 Builds on *Recent MH and WB Youth Trends: Anglosphere* (Greb, Rausch, Twenge and Haidt).
 
+All code is in R (4.3 or later).
+
 ## How it is organised
 
 ```
@@ -19,7 +21,7 @@ data/raw/<source>/        downloads as received (large files not in git) + MANIF
 data/manual/us_mtf/       Nik Greb's hand-cleaned MTF files (not in git, read-only)
 data/processed/<source>.csv   one tidy file per source, shared layout below
 data/combined/trends_long.csv everything stacked
-pipelines/<source>/       the script that turns raw files into the processed file
+pipelines/<source>/       the R script that turns raw files into the processed file
 analysis/change_table.R   the standard change table; rules in analysis/settings.yaml
 analysis/patterns.R       pattern labels (DRAFT rules)
 outputs/<source>/         change tables, pattern labels, graphs

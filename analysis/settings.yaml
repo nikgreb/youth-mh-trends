@@ -1,4 +1,4 @@
-# Change-table settings per source. Change the baseline here and rerun analysis/change_table.py.
+# Change-table settings per source. Change the baseline here and rerun analysis/change_table.R.
 us_mtf:
   age_group: grades_8_10_12_mean
   baseline: [2008, 2010]        # mean of every survey year in this range
