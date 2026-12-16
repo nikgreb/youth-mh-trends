@@ -1,52 +1,51 @@
 # Youth mental health trends
 
 Time trends in adolescent mental health and well-being across the Anglosphere, Europe and East Asia,
-built from official data so every number can be traced back to its source.
+built from official data so every number can be traced back to the file it came from.
+It builds on *Recent MH and WB Youth Trends: Anglosphere* (Greb, Rausch, Twenge and Haidt).
 
 Outcomes are grouped in three levels, all equally important:
-- **L1**: fatal suicide
-- **L2**: clinical disorders, self-harm and suicidal ideation
-- **L3**: well-being
+**L1** fatal suicide · **L2** clinical disorders, self-harm and suicidal ideation · **L3** well-being.
 
-Builds on *Recent MH and WB Youth Trends: Anglosphere* (Greb, Rausch, Twenge and Haidt).
+Sources so far: Monitoring the Future (US) and the Youth Risk Behavior Survey (US). The full list of planned
+sources is in `notes/sources.yaml`.
 
-All code is in R (4.3 or later).
+## What is in each folder
 
-## How it is organised
+The work flows from left to right: **raw data → code → clean data → results**.
 
-```
-catalog/sources.yaml      every source: coverage, level, ages, years, access, build status
-catalog/outcomes.yaml     outcome dictionary: id, L1/L2/L3, survey wording
-data/raw/<source>/        downloads as received (large files not in git) + MANIFEST.md (URL, date, checksum)
-data/manual/us_mtf/       Nik Greb's hand-cleaned MTF files (not in git, read-only)
-data/processed/<source>.csv   one tidy file per source, shared layout below
-data/combined/trends_long.csv everything stacked
-pipelines/<source>/       the R script that turns raw files into the processed file
-analysis/change_table.R   the standard change table; rules in analysis/settings.yaml
-analysis/patterns.R       pattern labels (DRAFT rules)
-outputs/<source>/         change tables, pattern labels, graphs
-docs/                     methods, audits, changelog
-tests/                    schema checks and "reproduces the published numbers" checks
-```
-
-Shared layout of every processed file:
-
-```
-country,source_id,outcome_id,level,sex,age_group,year,value,unit,ci_low,ci_high,n,break_flag,notes
-```
-
-## Rebuilding
-
-1. Copy `paths.example.yaml` to `paths.local.yaml` and point it at the large raw files.
-2. In R: `install.packages(c("data.table", "yaml", "ggplot2", "scales", "testthat"))`
-3. `./run_all.sh`
-
-To change a baseline (for example 2010 to 2008-10), edit `analysis/settings.yaml` and rerun.
-
-## Status
-
-| Source | Status |
+| Folder | What it holds |
 |---|---|
-| Monitoring the Future (US) | done: rates, change table (2008-10 baseline), graphs, audit |
-| YRBS (US) | done: rates 1991-2025 from CDC microdata, change table (2009-11 baseline) |
-| 42 other sources | listed in `catalog/sources.yaml`, not started |
+| `data/raw/` | The original files exactly as received, one folder per source, compressed to fit on GitHub. Each folder has a `SOURCE.md` saying where the files came from and when. Nothing here is ever edited. |
+| `data/raw/us_mtf/` | Nik's hand-cleaned MTF files: 12th grade forms 1-6 and 8th/10th grade forms 1-4. |
+| `data/raw/us_yrbs/` | CDC's national YRBS file, 1991-2025, plus CDC's layout files. |
+| `data/clean/` | One tidy table per source, all with the same columns, plus `all_sources.csv` with everything stacked. `us_mtf_by_grade.csv` is the MTF table with each grade separate. |
+| `code/` | All the R code (list below). |
+| `results/` | The finished tables and graphs, one folder per source. |
+| `notes/` | The source list, outcome list (with each outcome's L1/L2/L3 level), methods, the changelog and the December 2026 MTF audit. |
+
+## The code, in the order it runs
+
+| Script | What it does |
+|---|---|
+| `code/setup.R` | Loads packages and names the folders. Every other script starts by running it. |
+| `code/us_mtf.R` | Reads the raw MTF files and computes weighted percentages by measure, sex, grade and year. |
+| `code/us_yrbs.R` | Reads CDC's YRBS file and computes weighted percentages by measure, sex and year. |
+| `code/combine.R` | Stacks every clean table into `data/clean/all_sources.csv`. |
+| `code/change_table.R` | Builds the standard change table (baseline, peak, change since baseline, and so on) for one source. |
+| `code/settings.yaml` | The change-table rules for each source, such as the baseline years. Change them here, not in the code. |
+| `code/patterns.R` | Labels each trend (worsening, plateauing, partial, full or beyond COVID recovery). Draft rules, awaiting review. |
+| `code/us_mtf_graphs_*.R` | The MTF graphs: girls vs boys, and by grade. |
+| `code/checks.R` | Checks that the clean tables have the right columns and still reproduce published numbers. |
+| `code/run_all.R` | Runs all of the above in order. |
+
+## Rebuilding everything
+
+1. Install R (4.3 or later) and, once: `install.packages(c("data.table", "R.utils", "yaml", "ggplot2", "scales", "testthat"))`
+2. From this folder: `Rscript code/run_all.R`
+
+## Columns of every clean table
+
+`country, source_id, outcome_id, level, sex, age_group, year, value, unit, ci_low, ci_high, n, break_flag, notes`
+
+`value` is a percentage of students; `n` is the number of students answering; `level` is L1, L2 or L3.

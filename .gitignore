@@ -1,7 +1,3 @@
-paths.local.yaml
-data/raw/**/*.dat
-data/raw/**/*.zip
-data/raw/**/*.csv
-data/manual/**/*.csv
-__pycache__/
-*.pyc
+.Rhistory
+.RData
+.Rproj.user/
