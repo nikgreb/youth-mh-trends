@@ -7,7 +7,7 @@ SOURCES <- sapply(read_yaml_utf8("notes/sources.yaml"), `[[`, "id")
 processed <- function(src) fread(file.path(CLEAN, paste0(src, ".csv")))
 
 test_that("processed files follow the shared layout", {
-  for (src in c("us_mtf", "us_yrbs", "gbr_ons_suicide", "gbr_self_harm_admissions", "can_statcan_suicide", "gbr_mhcyp", "gbr_mhcyp_more", "us_cdc_suicide", "us_cdc_self_harm_ed")) {
+  for (src in c("us_mtf", "us_yrbs", "gbr_ons_suicide", "gbr_self_harm_admissions", "can_statcan_suicide", "gbr_mhcyp", "gbr_mhcyp_more", "us_cdc_suicide", "us_cdc_self_harm_ed", "can_cchs")) {
     d <- processed(src)
     expect_identical(names(d), SHARED_COLUMNS)
     expect_true(all(d$source_id %in% SOURCES))

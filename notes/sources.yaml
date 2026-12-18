@@ -564,20 +564,22 @@
   access_note: trend tables published
   status: not started
   verified: false
-- id: can_canadian_community_health
-  name: Canadian Community Health Survey
+- id: can_cchs
+  name: Canadian Community Health Survey (Statistics Canada)
   group: Anglosphere remainder
-  coverage: Canada
+  coverage: Canada (excluding territories from 2015)
   levels:
   - L2
   - L3
-  outcomes: Self-rated mental health, mood and anxiety disorders
-  ages: 12–17
-  years: 2003–2024
-  access: medium
-  access_note: public microdata
-  status: not started
-  verified: false
+  outcomes: Mood disorder, anxiety disorder (2022 only), self-rated mental health, life satisfaction, life stress
+  ages: 12-19 (2003-2014), 12-17 (2015-2022)
+  years: 2003, 2005, 2007-2022; two series with a 2015 redesign break and a 2022 mode break
+  access: low
+  access_note: published tables 13-10-0451-01 (2003-2014) and 13-10-0096-01 (2015-2022); 13-10-0905-01 (2015-2025) is adults 18+ only
+  status: in progress
+  verified: true
+  pipeline: code/can_cchs.R
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310009601
 - id: aus_abs_causes_death
   name: ABS causes of death and AIHW self-harm hospitalisations
   group: Anglosphere remainder

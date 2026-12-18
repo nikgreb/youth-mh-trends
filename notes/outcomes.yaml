@@ -54,6 +54,26 @@ self_harm_ed_visits:
   label: Emergency department visits for self-harm
   unit: visits per 100,000
   wording: {us_cdc_self_harm_ed: "Nonfatal self-harm injuries treated in hospital emergency departments (NEISS-AIP national estimate), all mechanisms, all dispositions"}
+mood_disorder:
+  level: L2
+  label: Mood disorder (diagnosed by a health professional, self-reported)
+  wording: {can_cchs: "Has a mood disorder such as depression, bipolar disorder, mania or dysthymia, diagnosed by a health professional"}
+anxiety_disorder:
+  level: L2
+  label: Anxiety disorder (diagnosed by a health professional, self-reported)
+  wording: {can_cchs: "Has an anxiety disorder such as a phobia, obsessive-compulsive disorder or a panic disorder, diagnosed by a health professional"}
+mental_health_fair_poor:
+  level: L3
+  label: Self-rated mental health fair or poor
+mental_health_very_good_excellent:
+  level: L3
+  label: Self-rated mental health very good or excellent
+life_satisfaction:
+  level: L3
+  label: Satisfied or very satisfied with life
+life_stress:
+  level: L3
+  label: Most days quite a bit or extremely stressful
 depressive_symptoms:   # L2: a clinical disorder (confirmed by Nik, 18 Dec 2026)
   level: L2
   label: Depressive symptoms

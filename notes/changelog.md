@@ -32,3 +32,7 @@
 - Suicide rates by sex and 5-year age group, 2000-2024 (2001-2024 from WISQARS Fatal, 2000 from CDC WONDER); ED visits for nonfatal self-harm, 2001-2024 (WISQARS Nonfatal).
 - Change tables on a 2008-10 baseline to 2024 (peak searched from 2020, as in the Anglosphere doc), age tables (2000-09 or 2001-09 vs 2019; 2020-21 vs 2024), girls/boys graphs.
 - Replicates the Anglosphere doc's CDC tables; the few differences are listed in notes/doc_checks.md.
+
+## 2026-12-18: Canadian Community Health Survey (data only)
+- Youth mood disorder, anxiety disorder, self-rated mental health, life satisfaction and stress by sex: ages 12-19 for 2003-2014, ages 12-17 for 2015-2022.
+- No change table yet: the baseline and how to handle the 2015 and 2022 breaks are open questions for Nik.

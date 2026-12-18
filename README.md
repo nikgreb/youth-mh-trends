@@ -23,6 +23,7 @@ The work flows from left to right: **raw data → code → clean data → result
 | `data/raw/us_cdc_self_harm_ed/` | CDC emergency department visits for self-harm by age and sex, 2001-2024 (WISQARS Nonfatal). |
 | `data/raw/gbr_ons_suicide/` | ONS's suicide reference tables for England and Wales, 1981-2025. |
 | `data/raw/can_statcan_suicide/` | Statistics Canada's deaths-by-cause table, 2000-2024. |
+| `data/raw/can_cchs/` | Statistics Canada's Canadian Community Health Survey tables: youth 12-19 (2003-2014) and 12-17 (2015-2022). |
 | `data/raw/gbr_mhcyp/` | NHS England's 2023 children's mental health survey tables (probable mental disorder, 2017-2023). |
 | `data/raw/gbr_self_harm_admissions/` | OHID Fingertips self-harm admissions, ages 10-24, England, 2011/12-2023/24. |
 | `data/clean/` | One tidy table per source, all with the same columns, plus `all_sources.csv` with everything stacked. `us_mtf_by_grade.csv` is the MTF table with each grade separate. |
@@ -43,6 +44,7 @@ The work flows from left to right: **raw data → code → clean data → result
 | `code/gbr_ons_suicide.R` | Reads the ONS tables and keeps suicide rates for ages 10-14 and 15-19 by sex. |
 | `code/gbr_self_harm_admissions.R` | Reads the Fingertips file and keeps England's self-harm admission rates by sex. |
 | `code/can_statcan_suicide.R` | Reads the Statistics Canada table and keeps suicide rates for ages 10-14 and 15-19 by sex. |
+| `code/can_cchs.R` | Reads the CCHS tables and keeps youth mood and anxiety disorder, self-rated mental health, life satisfaction and stress by sex. |
 | `code/gbr_mhcyp.R` | Reads the survey tables and keeps probable mental disorder by age group and sex. |
 | `code/gbr_mhcyp_more.R` | Reads more measures from the same survey: loneliness, sleep, self-harm, eating problems and disorders, and pessimism about the future. |
 | `code/combine.R` | Stacks every clean table into `data/clean/all_sources.csv`. |
