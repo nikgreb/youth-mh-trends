@@ -40,3 +40,18 @@ gbr_ons_suicide:
   total_change_decimals: 0
   better_when_higher: []
   order: [suicide_rate]
+gbr_self_harm_admissions:
+  age_group: ages_10_24
+  baseline: [2011, 2013]        # first three years published (2011/12 to 2013/14); no earlier data in this series
+  peak_from: 2015
+  last_year: 2023               # 2023/24
+  improvement_margin: 0.03
+  no_improvement_ref: 2020
+  closest_from: 2011
+  levels: {"2019": [2019, 2019], "2020-21": [2020, 2021], "2022-23": [2022, 2023]}
+  decimals: 1
+  abs_unit: " per 100k"
+  abs_decimals: 1
+  total_change_decimals: 0
+  better_when_higher: []
+  order: [self_harm_admissions]

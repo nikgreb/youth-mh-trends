@@ -481,16 +481,17 @@
 - id: gbr_self_harm_admissions
   name: Hospital admissions for self-harm (OHID Fingertips)
   group: Anglosphere remainder
-  coverage: UK
+  coverage: UK (England)
   levels:
   - L2
   outcomes: Self-harm admissions
-  ages: 10–14, 15–19
-  years: 2011–2024, annual
+  ages: 10–24 (10–14 and 15–19 not published by sex in the Fingertips API)
+  years: 2011/12–2023/24, annual (financial years)
   access: low
-  access_note: trend tables published
-  status: not started
-  verified: false
+  access_note: Fingertips API, indicator 90813
+  status: done
+  verified: true
+  pipeline: code/gbr_self_harm_admissions.R
 - id: gbr_good_childhood_report
   name: Good Childhood Report and Understanding Society youth panel
   group: Anglosphere remainder

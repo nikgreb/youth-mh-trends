@@ -1,0 +1,4 @@
+source_id,outcome_id,sex,age_group,last_year,pattern
+gbr_self_harm_admissions,self_harm_admissions,All,ages_10_24,2023,beyond COVID recovery
+gbr_self_harm_admissions,self_harm_admissions,F,ages_10_24,2023,beyond COVID recovery
+gbr_self_harm_admissions,self_harm_admissions,M,ages_10_24,2023,beyond COVID recovery

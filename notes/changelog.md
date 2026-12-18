@@ -16,3 +16,7 @@
 ## 2026-12-18: UK suicide rates (ONS)
 - England and Wales suicide rates, ages 10-14 and 15-19, by sex, 1981-2025; change table on a 2008-10 baseline; graphs.
 - Change tables can now hold several age groups and units other than percentage points.
+
+## 2026-12-18: UK self-harm admissions (OHID Fingertips)
+- England, ages 10-24, by sex, 2011/12-2023/24; 2011-13 baseline (no earlier years); 2022/23 on flagged for a recording change.
+- One shared girls-vs-boys graph script for the UK sources (code/graphs_girls_boys.R).
