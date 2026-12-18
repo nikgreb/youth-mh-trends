@@ -11,13 +11,13 @@ GRAPHS <- list(
     note = "Emergency hospital admissions for intentional self-harm per 100,000, age-standardised, by financial year (2019 = April 2019 to March 2020). Grey band = 2010-2015. From 2022/23 a change in how same day emergency care is recorded may lower the counts, so part of the recent fall is a recording change. Source: OHID Fingertips, indicator 90813.",
     small = c()),
   can_statcan_suicide = list(title = "Suicide Rate (Canada, Ages %s)", y = "Deaths per 100,000",
-    note = "Suicide deaths per 100,000, by year of death, Canada. Grey band = 2010-2015. 2024 is preliminary and may undercount deaths. Source: Statistics Canada, table 13-10-0392-01.",
+    note = "Suicide deaths per 100,000, by year of death, Canada. Grey band = 2010-2015. 2024 is preliminary and not shown. Source: Statistics Canada, table 13-10-0392-01.",
     small = c(ages_10_14 = " Based on few deaths (about 10-25 a year per sex), so single years jump around.")))
 src <- commandArgs(TRUE)[1]; G <- GRAPHS[[src]]
 S <- read_yaml_utf8(file.path(ROOT, "code", "settings.yaml"))[[src]]; b0 <- S$baseline[1]; b1 <- S$baseline[2]
 blab <- if (b0 == b1) b0 else paste0(b0, "-", substr(b1, 3, 4))
 OUT <- file.path(RESULTS, src); dir.create(file.path(OUT, "png"), recursive = TRUE, showWarnings = FALSE)
-d <- fread(file.path(CLEAN, paste0(src, ".csv")))[sex %in% c("F", "M")]
+d <- fread(file.path(CLEAN, paste0(src, ".csv")))[sex %in% c("F", "M") & year <= S$last_year]   # same last year as the change table
 d[, sex := c(F = "Girls", M = "Boys")[sex]]
 COL <- c(Girls = "#f47230", Boys = "#257de0"); SEC <- "#666666"
 AGES <- setNames(gsub("_", "-", sub("ages_", "", unique(d$age_group))), unique(d$age_group))
