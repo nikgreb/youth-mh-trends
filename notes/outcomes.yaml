@@ -4,7 +4,7 @@ suicide_rate:
   level: L1
   label: Suicide rate
   unit: deaths per 100,000
-depressive_symptoms:   # level L2 assumed; to confirm with Nik
+depressive_symptoms:   # L2: a clinical disorder (confirmed by Nik, 18 Dec 2026)
   level: L2
   label: Depressive symptoms
   wording: {us_mtf: "Bentler 6-item scale, mean of 3.0 or more (agree side)"}
