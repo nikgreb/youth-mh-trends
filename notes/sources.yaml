@@ -468,16 +468,17 @@
 - id: gbr_mhcyp
   name: Mental Health of Children and Young People survey (NHS England)
   group: Anglosphere remainder
-  coverage: UK
+  coverage: UK (England)
   levels:
   - L2
-  outcomes: Probable mental disorder, eating problems
-  ages: 8–16, 17–19, 20–25
-  years: 2017, 2020–2023
-  access: low
-  access_note: trend tables published
-  status: not started
-  verified: false
+  outcomes: Probable mental disorder (SDQ)
+  ages: 8–10, 11–16, 17–19, 20–23
+  years: 2017, 2020, 2021, 2022, 2023
+  access: manual
+  access_note: Excel data tables, downloaded by hand (the site blocks automated downloads)
+  status: done
+  verified: true
+  pipeline: code/gbr_mhcyp.R
 - id: gbr_self_harm_admissions
   name: Hospital admissions for self-harm (OHID Fingertips)
   group: Anglosphere remainder

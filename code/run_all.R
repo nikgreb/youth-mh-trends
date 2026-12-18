@@ -1,7 +1,7 @@
 # Rebuild everything from the raw files, in order. Run from the repository's top folder:
 #   Rscript code/run_all.R
 sources <- c("us_mtf", "us_yrbs", "gbr_ons_suicide", "gbr_self_harm_admissions", "can_statcan_suicide")
-steps <- c(paste0("code/", sources, ".R"), "code/combine.R",
+steps <- c(paste0("code/", c(sources, "gbr_mhcyp"), ".R"), "code/combine.R",   # gbr_mhcyp: data only (5 survey years, no baseline)
            paste("code/change_table.R", sources), paste("code/patterns.R", sources),
            "code/us_mtf_graphs_by_grade.R", "code/us_mtf_graphs_girls_boys.R",
            paste("code/graphs_girls_boys.R", c("gbr_ons_suicide", "gbr_self_harm_admissions", "can_statcan_suicide")),

@@ -23,3 +23,6 @@
 
 ## 2026-12-18: Canada suicide rates (Statistics Canada)
 - Ages 10-14 and 15-19 by sex, 2000-2024; change table on 2008-10, ending 2023 because 2024 is preliminary.
+
+## 2026-12-18: NHS England children's mental health survey
+- Probable mental disorder (SDQ) by age group and sex, 2017 and 2020-2023, with confidence intervals. Data only: no baseline years.

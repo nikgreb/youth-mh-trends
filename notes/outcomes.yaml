@@ -4,6 +4,10 @@ suicide_rate:
   level: L1
   label: Suicide rate
   unit: deaths per 100,000
+probable_mental_disorder:
+  level: L2
+  label: Probable mental disorder
+  wording: {gbr_mhcyp: "Strengths and Difficulties Questionnaire score in the 'probable disorder' band (a screening measure, not a diagnosis)"}
 self_harm_admissions:
   level: L2
   label: Hospital admissions for self-harm
