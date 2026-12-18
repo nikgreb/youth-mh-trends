@@ -39,6 +39,7 @@ The work flows from left to right: **raw data → code → clean data → result
 | `code/gbr_self_harm_admissions.R` | Reads the Fingertips file and keeps England's self-harm admission rates by sex. |
 | `code/can_statcan_suicide.R` | Reads the Statistics Canada table and keeps suicide rates for ages 10-14 and 15-19 by sex. |
 | `code/gbr_mhcyp.R` | Reads the survey tables and keeps probable mental disorder by age group and sex. |
+| `code/gbr_mhcyp_more.R` | Reads more measures from the same survey: loneliness, sleep, self-harm, eating problems and disorders, and pessimism about the future. |
 | `code/combine.R` | Stacks every clean table into `data/clean/all_sources.csv`. |
 | `code/change_table.R` | Builds the standard change table (baseline, peak, change since baseline, and so on) for one source. |
 | `code/settings.yaml` | The change-table rules for each source, such as the baseline years. Change them here, not in the code. |

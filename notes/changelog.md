@@ -26,3 +26,4 @@
 
 ## 2026-12-18: NHS England children's mental health survey
 - Probable mental disorder (SDQ) by age group and sex, 2017 and 2020-2023, with confidence intervals. Data only: no baseline years.
+- More MHCYP measures (code/gbr_mhcyp_more.R): loneliness, sleep problems, self-harm, eating problems and disorders, pessimism about the future.

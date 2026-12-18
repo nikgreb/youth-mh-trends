@@ -471,14 +471,14 @@
   coverage: UK (England)
   levels:
   - L2
-  outcomes: Probable mental disorder (SDQ)
-  ages: 8–10, 11–16, 17–19, 20–23
-  years: 2017, 2020, 2021, 2022, 2023
+  outcomes: Probable mental disorder (SDQ), loneliness, sleep problems, self-harm, eating problems and disorders, pessimism about the future
+  ages: 8–25 in age bands that differ by table
+  years: 2017, 2020, 2021, 2022, 2023 (which years differ by measure)
   access: manual
   access_note: Excel data tables, downloaded by hand (the site blocks automated downloads)
   status: done
   verified: true
-  pipeline: code/gbr_mhcyp.R
+  pipeline: code/gbr_mhcyp.R, code/gbr_mhcyp_more.R
 - id: gbr_self_harm_admissions
   name: Hospital admissions for self-harm (OHID Fingertips)
   group: Anglosphere remainder

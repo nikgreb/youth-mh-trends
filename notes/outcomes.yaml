@@ -8,6 +8,42 @@ probable_mental_disorder:
   level: L2
   label: Probable mental disorder
   wording: {gbr_mhcyp: "Strengths and Difficulties Questionnaire score in the 'probable disorder' band (a screening measure, not a diagnosis)"}
+self_harm_past_month:
+  level: L2
+  label: Self-harm in the past month
+  wording: {gbr_mhcyp: "Tried to harm themselves in the last 4 weeks (parent report for 8-10, child for 11-16, young person for 17-24)"}
+self_harm_lifetime:
+  level: L2
+  label: Self-harm ever
+  wording: {gbr_mhcyp: "Over the whole of their lifetime, tried to harm themselves"}
+eating_problems_screen:
+  level: L2
+  label: Screen positive for possible eating problems
+  wording: {gbr_mhcyp: "SCOFF-based screen (a screen, not a diagnosis)"}
+eating_disorder:
+  level: L2
+  label: Any eating disorder
+  wording: {gbr_mhcyp: "DAWBA eating disorder assessment, 2017 and 2023"}
+sleep_problems:
+  level: L3
+  label: Sleep problems on 3 or more nights in the past week
+  wording: {gbr_mhcyp: "Problems sleeping on 3 or more of the last 7 nights"}
+pessimism_jobs:
+  level: L3
+  label: Not optimistic about job prospects
+  wording: {gbr_mhcyp: "Not very or not at all optimistic about job prospects, ages 17-23"}
+pessimism_money:
+  level: L3
+  label: Not optimistic about having enough money
+  wording: {gbr_mhcyp: "Not very or not at all optimistic about having enough money, ages 17-23"}
+pessimism_housing:
+  level: L3
+  label: Not optimistic about having somewhere secure to live
+  wording: {gbr_mhcyp: "Not very or not at all optimistic about having somewhere secure to live, ages 17-23"}
+pessimism_health:
+  level: L3
+  label: Not optimistic about their health
+  wording: {gbr_mhcyp: "Not very or not at all optimistic about their health; in 2021 the option said only 'Your health', from 2022 'including mental health and wellbeing'"}
 self_harm_admissions:
   level: L2
   label: Hospital admissions for self-harm
@@ -45,7 +81,7 @@ self_satisfaction:
 loneliness:
   level: L3
   label: Loneliness
-  wording: {us_mtf: "\"A lot of times I feel lonely\": agree or mostly agree"}
+  wording: {us_mtf: "\"A lot of times I feel lonely\": agree or mostly agree", gbr_mhcyp: "Feels lonely often or always (11-16 and 17-22)"}
 meaninglessness:
   level: L3
   label: Life feels meaningless
