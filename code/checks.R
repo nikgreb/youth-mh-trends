@@ -2,18 +2,18 @@
 # Run from the repository root: Rscript code/checks.R
 suppressPackageStartupMessages(library(testthat))
 source("code/setup.R"); source("code/change_table.R")
-OUTCOMES <- read_yaml("notes/outcomes.yaml", fileEncoding = "UTF-8")
-SOURCES <- sapply(read_yaml("notes/sources.yaml", fileEncoding = "UTF-8"), `[[`, "id")
+OUTCOMES <- read_yaml_utf8("notes/outcomes.yaml")
+SOURCES <- sapply(read_yaml_utf8("notes/sources.yaml"), `[[`, "id")
 processed <- function(src) fread(file.path(CLEAN, paste0(src, ".csv")))
 
 test_that("processed files follow the shared layout", {
-  for (src in c("us_mtf", "us_yrbs")) {
+  for (src in c("us_mtf", "us_yrbs", "gbr_ons_suicide")) {
     d <- processed(src)
     expect_identical(names(d), SHARED_COLUMNS)
     expect_true(all(d$source_id %in% SOURCES))
     expect_true(all(d$outcome_id %in% names(OUTCOMES)))
     lv <- unique(d[, .(outcome_id, level)]); expect_true(all(mapply(function(o, l) OUTCOMES[[o]]$level == l, lv$outcome_id, lv$level)))
-    expect_true(all(d$sex %in% c("F", "M", "All")) && all(d$value >= 0 & d$value <= 100))
+    expect_true(all(d$sex %in% c("F", "M", "All")) && all(d$value >= 0 & (d$unit != "pct" | d$value <= 100)))
     expect_false(any(duplicated(d[, .(source_id, outcome_id, sex, age_group, year)])))
   }
 })

@@ -1,0 +1,5 @@
+Age,outcome_id,Sex,Improvements started? When?,Earlier year with the closest rate to 2025,% change 2008-10 to 2019,% change peak to 2025,Abs change 2008-10 to 2019,Abs change peak to 2025,% change 2008-10 to 2025,2008-10,2019,2020-21,2023-2025
+ages_10_14,suicide_rate,Girls,No,--,+104.6%,+118.8%,+0.15 per 100k,+0.48 per 100k,+517%,0.14,0.29,0.43,0.79
+ages_10_14,suicide_rate,Boys,"Yes, peaked in 2023",2014,+242.3%,-66.7%,+0.24 per 100k,-0.42 per 100k,+115%,0.10,0.34,0.36,0.37
+ages_15_19,suicide_rate,Girls,"Yes, peaked in 2019",2018,+103.2%,-8.8%,+2.02 per 100k,-0.35 per 100k,+85%,1.96,3.98,3.31,3.33
+ages_15_19,suicide_rate,Boys,"Yes, peaked in 2021",2017,+44.2%,-16.6%,+2.20 per 100k,-1.44 per 100k,+45%,4.97,7.17,7.68,7.81

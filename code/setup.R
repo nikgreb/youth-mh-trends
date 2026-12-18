@@ -9,3 +9,5 @@ NOTES   <- file.path(ROOT, "notes")             # source list, outcome list, met
 MTF_DIR <- file.path(RAW, "us_mtf")
 SHARED_COLUMNS <- c("country", "source_id", "outcome_id", "level", "sex", "age_group", "year",
                     "value", "unit", "ci_low", "ci_high", "n", "break_flag", "notes")
+# Read a YAML file as UTF-8 whatever the computer's language settings
+read_yaml_utf8 <- function(f) yaml.load(paste(readLines(f, encoding = "UTF-8", warn = FALSE), collapse = "\n"))

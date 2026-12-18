@@ -451,19 +451,20 @@
   access_note: public microdata
   status: not started
   verified: false
-- id: gbr_ons_suicides_england
+- id: gbr_ons_suicide
   name: ONS suicides in England and Wales
   group: Anglosphere remainder
-  coverage: UK
+  coverage: UK (England and Wales)
   levels:
   - L1
   outcomes: Suicide rates by sex
   ages: 10–14, 15–19
-  years: 1981–2024, annual
+  years: 1981–2025, annual, by year of registration
   access: low
-  access_note: trend tables published
-  status: not started
-  verified: false
+  access_note: trend tables published (reference tables xlsx, Table 2)
+  status: done
+  verified: true
+  pipeline: code/gbr_ons_suicide.R
 - id: gbr_mhcyp
   name: Mental Health of Children and Young People survey (NHS England)
   group: Anglosphere remainder

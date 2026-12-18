@@ -25,7 +25,7 @@ pattern_label <- function(year, value, worse = 1, margin = MARGIN) {
 
 patterns <- function(source) {
   d <- fread(file.path(CLEAN, paste0(source, ".csv")))[!is.na(value)]
-  oc <- read_yaml(file.path(NOTES, "outcomes.yaml"))
+  oc <- read_yaml_utf8(file.path(NOTES, "outcomes.yaml"))
   better <- names(oc)[sapply(oc, function(x) isTRUE(x$better_when_higher))]
   d[, if (PRE_COVID_YEAR %in% year && max(year) > PEAK_FROM)
         .(source_id = source, last_year = max(year), pattern = pattern_label(year, value, if (outcome_id %in% better) -1 else 1)),

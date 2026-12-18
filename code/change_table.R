@@ -10,10 +10,18 @@ yrs_label <- function(a, b) {
 sgn <- function(x, d, suffix) paste0(ifelse(round(x, d) >= 0, "+", "-"), formatC(abs(x), format = "f", digits = d), suffix)
 
 change_table <- function(source, settings = NULL, data = NULL) {
-  S <- if (is.null(settings)) read_yaml(file.path(ROOT, "code", "settings.yaml"))[[source]] else settings
+  S <- if (is.null(settings)) read_yaml_utf8(file.path(ROOT, "code", "settings.yaml"))[[source]] else settings
   d <- if (is.null(data)) fread(file.path(CLEAN, paste0(source, ".csv"))) else data
+  if (length(S$age_group) > 1) {   # one block of rows per age group, with an Age column
+    return(rbindlist(lapply(S$age_group, function(a) {
+      S1 <- S; S1$age_group <- a
+      cbind(Age = a, change_table(source, S1, d))
+    })))
+  }
   d <- d[age_group == S$age_group]
   b0 <- S$baseline[1]; b1 <- S$baseline[2]; bl <- yrs_label(b0, b1); dec <- S$decimals; last <- S$last_year
+  au <- if (is.null(S$abs_unit)) "pp" else S$abs_unit            # unit of the absolute changes
+  ad <- if (is.null(S$abs_decimals)) 1 else S$abs_decimals
   rows <- list()
   for (oid in S$order) for (sx in c("F", "M")) {
     s <- d[outcome_id == oid & sex == sx][order(year)]; v <- setNames(s$value, s$year); y <- s$year
@@ -32,7 +40,7 @@ change_table <- function(source, settings = NULL, data = NULL) {
     }
     row <- list(outcome_id = oid, Sex = if (sx == "F") "Girls" else "Boys", started, closest,
                 sgn((y19 / base - 1) * 100, 1, "%"), sgn((end / ref - 1) * 100, 1, "%"),
-                sgn(y19 - base, 1, "pp"), sgn(end - ref, 1, "pp"),
+                sgn(y19 - base, ad, au), sgn(end - ref, ad, au),
                 sgn((end / base - 1) * 100, S$total_change_decimals, "%"),
                 formatC(base, format = "f", digits = dec))
     names(row)[3:10] <- c("Improvements started? When?", paste("Earlier year with the closest rate to", last),
