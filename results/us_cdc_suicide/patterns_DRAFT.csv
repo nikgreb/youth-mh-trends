@@ -1,0 +1,33 @@
+source_id,outcome_id,sex,age_group,last_year,pattern
+us_cdc_suicide,suicide_rate,F,ages_10_14,2024,worsening
+us_cdc_suicide,suicide_rate,F,ages_15_19,2024,worsening
+us_cdc_suicide,suicide_rate,F,ages_20_24,2024,partial COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_25_29,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_30_34,2024,full COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_35_39,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_40_44,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_45_49,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_50_54,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_55_59,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_60_64,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_65_69,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_70_74,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_75_79,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,F,ages_80_84,2024,plateauing
+us_cdc_suicide,suicide_rate,F,ages_85_plus,2024,full COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_10_14,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_15_19,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_20_24,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_25_29,2024,full COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_30_34,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_35_39,2024,plateauing
+us_cdc_suicide,suicide_rate,M,ages_40_44,2024,plateauing
+us_cdc_suicide,suicide_rate,M,ages_45_49,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_50_54,2024,worsening
+us_cdc_suicide,suicide_rate,M,ages_55_59,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_60_64,2024,full COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_65_69,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_70_74,2024,worsening
+us_cdc_suicide,suicide_rate,M,ages_75_79,2024,beyond COVID recovery
+us_cdc_suicide,suicide_rate,M,ages_80_84,2024,plateauing
+us_cdc_suicide,suicide_rate,M,ages_85_plus,2024,partial COVID recovery

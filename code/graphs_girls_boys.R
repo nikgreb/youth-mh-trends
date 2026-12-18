@@ -12,12 +12,18 @@ GRAPHS <- list(
     small = c()),
   can_statcan_suicide = list(title = "Suicide Rate (Canada, Ages %s)", y = "Deaths per 100,000",
     note = "Suicide deaths per 100,000, by year of death, Canada. Grey band = 2010-2015. 2024 is preliminary and not shown. Source: Statistics Canada, table 13-10-0392-01.",
-    small = c(ages_10_14 = " Based on few deaths (about 10-25 a year per sex), so single years jump around.")))
+    small = c(ages_10_14 = " Based on few deaths (about 10-25 a year per sex), so single years jump around.")),
+  us_cdc_suicide = list(title = "Suicide Rate (USA, Ages %s)", y = "Deaths per 100,000",
+    note = "Suicide deaths per 100,000, by year of death, United States. Grey band = 2010-2015. Source: CDC WISQARS Fatal Injury Reports (2001-2024) and CDC WONDER (2000), from National Vital Statistics System death certificates.",
+    small = c()),
+  us_cdc_self_harm_ed = list(title = "Emergency Department Visits for Self-Harm (USA, Ages %s)", y = "Visits per 100,000",
+    note = "Nonfatal self-harm injuries treated in hospital emergency departments per 100,000, United States (national estimates from a sample of about 66 hospitals, so single years carry sampling error). Grey band = 2010-2015. Source: CDC WISQARS Nonfatal Injury Reports (NEISS-AIP).",
+    small = c()))
 src <- commandArgs(TRUE)[1]; G <- GRAPHS[[src]]
 S <- read_yaml_utf8(file.path(ROOT, "code", "settings.yaml"))[[src]]; b0 <- S$baseline[1]; b1 <- S$baseline[2]
 blab <- if (b0 == b1) b0 else paste0(b0, "-", substr(b1, 3, 4))
 OUT <- file.path(RESULTS, src); dir.create(file.path(OUT, "png"), recursive = TRUE, showWarnings = FALSE)
-d <- fread(file.path(CLEAN, paste0(src, ".csv")))[sex %in% c("F", "M") & year <= S$last_year]   # same last year as the change table
+d <- fread(file.path(CLEAN, paste0(src, ".csv")))[sex %in% c("F", "M") & year <= S$last_year & age_group %in% unlist(S$age_group)]   # same last year as the change table
 d[, sex := c(F = "Girls", M = "Boys")[sex]]
 COL <- c(Girls = "#f47230", Boys = "#257de0"); SEC <- "#666666"
 AGES <- setNames(gsub("_", "-", sub("ages_", "", unique(d$age_group))), unique(d$age_group))

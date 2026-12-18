@@ -30,6 +30,36 @@
   verified: true
   pipeline: pipelines/us_yrbs
   url: https://www.cdc.gov/yrbs/data/index.html
+- id: us_cdc_suicide
+  name: CDC suicide rates (WISQARS Fatal Injury Reports; 2000 from CDC WONDER)
+  group: Anglosphere
+  coverage: USA
+  levels:
+  - L1
+  outcomes: Suicide rate by sex and 5-year age group
+  ages: 10-14, 15-19, and every 5-year group to 85+
+  years: 2000-2024, annual, by year of death
+  access: low
+  access_note: WISQARS Explore pages (no documented API; same requests scripted in code/fetch_wisqars.R); CDC WONDER API for 2000
+  status: done
+  verified: true
+  pipeline: code/us_cdc_suicide.R
+  url: https://wisqars.cdc.gov/explore/fatal/
+- id: us_cdc_self_harm_ed
+  name: CDC emergency department visits for nonfatal self-harm (WISQARS Nonfatal, NEISS-AIP)
+  group: Anglosphere
+  coverage: USA
+  levels:
+  - L2
+  outcomes: Emergency department visits for self-harm by sex and age group
+  ages: 10-14, 15-19, and adult age groups
+  years: 2001-2024, annual
+  access: low
+  access_note: WISQARS Explore pages (no documented API; same requests scripted in code/fetch_wisqars.R)
+  status: done
+  verified: true
+  pipeline: code/us_cdc_self_harm_ed.R
+  url: https://wisqars.cdc.gov/explore/nonfatal/
 - id: xn_who_mortality
   name: WHO Mortality Database
   group: Cross-national

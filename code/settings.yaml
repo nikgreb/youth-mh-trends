@@ -70,3 +70,33 @@ can_statcan_suicide:
   total_change_decimals: 0
   better_when_higher: []
   order: [suicide_rate]
+us_cdc_suicide:
+  age_group: [ages_10_14, ages_15_19]
+  baseline: [2008, 2010]
+  peak_from: 2020               # as in the Anglosphere doc's CDC tables: peak = highest year from 2020 on (other sources use 2015)
+  last_year: 2024
+  improvement_margin: 0.03
+  no_improvement_ref: 2020
+  closest_from: 2010
+  levels: {"2019": [2019, 2019], "2020-21": [2020, 2021], "2022-24": [2022, 2024]}
+  decimals: 2
+  abs_unit: " per 100k"
+  abs_decimals: 2
+  total_change_decimals: 1
+  better_when_higher: []
+  order: [suicide_rate]
+us_cdc_self_harm_ed:
+  age_group: [ages_10_14, ages_15_19]
+  baseline: [2008, 2010]
+  peak_from: 2020               # as in the Anglosphere doc's CDC tables
+  last_year: 2024
+  improvement_margin: 0.03
+  no_improvement_ref: 2020
+  closest_from: 2010
+  levels: {"2019": [2019, 2019], "2020-21": [2020, 2021], "2022-24": [2022, 2024]}
+  decimals: 2
+  abs_unit: " per 100k"
+  abs_decimals: 1
+  total_change_decimals: 1
+  better_when_higher: []
+  order: [self_harm_ed_visits]

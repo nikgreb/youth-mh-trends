@@ -27,3 +27,8 @@
 ## 2026-12-18: NHS England children's mental health survey
 - Probable mental disorder (SDQ) by age group and sex, 2017 and 2020-2023, with confidence intervals. Data only: no baseline years.
 - More MHCYP measures (code/gbr_mhcyp_more.R): loneliness, sleep problems, self-harm, eating problems and disorders, pessimism about the future.
+
+## 2026-12-18: US CDC suicide rates and self-harm ED visits (WISQARS)
+- Suicide rates by sex and 5-year age group, 2000-2024 (2001-2024 from WISQARS Fatal, 2000 from CDC WONDER); ED visits for nonfatal self-harm, 2001-2024 (WISQARS Nonfatal).
+- Change tables on a 2008-10 baseline to 2024 (peak searched from 2020, as in the Anglosphere doc), age tables (2000-09 or 2001-09 vs 2019; 2020-21 vs 2024), girls/boys graphs.
+- Replicates the Anglosphere doc's CDC tables; the few differences are listed in notes/doc_checks.md.

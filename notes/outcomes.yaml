@@ -49,6 +49,11 @@ self_harm_admissions:
   label: Hospital admissions for self-harm
   unit: admissions per 100,000
   wording: {gbr_self_harm_admissions: "Emergency hospital admissions for intentional self-harm, age-standardised, ages 10-24"}
+self_harm_ed_visits:
+  level: L2
+  label: Emergency department visits for self-harm
+  unit: visits per 100,000
+  wording: {us_cdc_self_harm_ed: "Nonfatal self-harm injuries treated in hospital emergency departments (NEISS-AIP national estimate), all mechanisms, all dispositions"}
 depressive_symptoms:   # L2: a clinical disorder (confirmed by Nik, 18 Dec 2026)
   level: L2
   label: Depressive symptoms
