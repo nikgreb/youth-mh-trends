@@ -7,7 +7,7 @@ It builds on *Recent MH and WB Youth Trends: Anglosphere* (Greb, Rausch, Twenge 
 Outcomes are grouped in three levels, all equally important:
 **L1** fatal suicide · **L2** clinical disorders, self-harm and suicidal ideation · **L3** well-being.
 
-Sources so far: Monitoring the Future (US), the Youth Risk Behavior Survey (US) ONS suicide rates (England and Wales) and hospital admissions for self-harm (England). The full list of planned
+Sources so far: Monitoring the Future (US), the Youth Risk Behavior Survey (US) ONS suicide rates (England and Wales) hospital admissions for self-harm (England) and Statistics Canada suicide rates. The full list of planned
 sources is in `notes/sources.yaml`.
 
 ## What is in each folder
@@ -20,6 +20,7 @@ The work flows from left to right: **raw data → code → clean data → result
 | `data/raw/us_mtf/` | Nik's hand-cleaned MTF files: 12th grade forms 1-6 and 8th/10th grade forms 1-4. |
 | `data/raw/us_yrbs/` | CDC's national YRBS file, 1991-2025, plus CDC's layout files. |
 | `data/raw/gbr_ons_suicide/` | ONS's suicide reference tables for England and Wales, 1981-2025. |
+| `data/raw/can_statcan_suicide/` | Statistics Canada's deaths-by-cause table, 2000-2024. |
 | `data/raw/gbr_self_harm_admissions/` | OHID Fingertips self-harm admissions, ages 10-24, England, 2011/12-2023/24. |
 | `data/clean/` | One tidy table per source, all with the same columns, plus `all_sources.csv` with everything stacked. `us_mtf_by_grade.csv` is the MTF table with each grade separate. |
 | `code/` | All the R code (list below). |
@@ -35,12 +36,13 @@ The work flows from left to right: **raw data → code → clean data → result
 | `code/us_yrbs.R` | Reads CDC's YRBS file and computes weighted percentages by measure, sex and year. |
 | `code/gbr_ons_suicide.R` | Reads the ONS tables and keeps suicide rates for ages 10-14 and 15-19 by sex. |
 | `code/gbr_self_harm_admissions.R` | Reads the Fingertips file and keeps England's self-harm admission rates by sex. |
+| `code/can_statcan_suicide.R` | Reads the Statistics Canada table and keeps suicide rates for ages 10-14 and 15-19 by sex. |
 | `code/combine.R` | Stacks every clean table into `data/clean/all_sources.csv`. |
 | `code/change_table.R` | Builds the standard change table (baseline, peak, change since baseline, and so on) for one source. |
 | `code/settings.yaml` | The change-table rules for each source, such as the baseline years. Change them here, not in the code. |
 | `code/patterns.R` | Labels each trend (worsening, plateauing, partial, full or beyond COVID recovery). Draft rules, awaiting review. |
 | `code/us_mtf_graphs_*.R` | The MTF graphs: girls vs boys, and by grade. |
-| `code/graphs_girls_boys.R` | Girls vs boys graphs for the UK sources, one per age group (`Rscript code/graphs_girls_boys.R gbr_ons_suicide`). |
+| `code/graphs_girls_boys.R` | Girls vs boys graphs for the UK and Canadian sources, one per age group (`Rscript code/graphs_girls_boys.R gbr_ons_suicide`). |
 | `code/checks.R` | Checks that the clean tables have the right columns and still reproduce published numbers. |
 | `code/run_all.R` | Runs all of the above in order. |
 

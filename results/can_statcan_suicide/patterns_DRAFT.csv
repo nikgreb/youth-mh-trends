@@ -1,0 +1,7 @@
+source_id,outcome_id,sex,age_group,last_year,pattern
+can_statcan_suicide,suicide_rate,All,ages_10_14,2024,beyond COVID recovery
+can_statcan_suicide,suicide_rate,All,ages_15_19,2024,beyond COVID recovery
+can_statcan_suicide,suicide_rate,F,ages_10_14,2024,partial COVID recovery
+can_statcan_suicide,suicide_rate,F,ages_15_19,2024,beyond COVID recovery
+can_statcan_suicide,suicide_rate,M,ages_10_14,2024,beyond COVID recovery
+can_statcan_suicide,suicide_rate,M,ages_15_19,2024,beyond COVID recovery

@@ -505,6 +505,20 @@
   access_note: restricted or manual
   status: not started
   verified: false
+- id: can_statcan_suicide
+  name: Statistics Canada deaths by cause (table 13-10-0392-01)
+  group: Anglosphere remainder
+  coverage: Canada
+  levels:
+  - L1
+  outcomes: Suicide rates by sex
+  ages: 10–14, 15–19
+  years: 2000–2024, annual (2024 preliminary)
+  access: low
+  access_note: trend tables published (full table CSV)
+  status: done
+  verified: true
+  pipeline: code/can_statcan_suicide.R
 - id: can_canada_deaths_cihi
   name: Statistics Canada deaths and CIHI hospitalizations
   group: Anglosphere remainder

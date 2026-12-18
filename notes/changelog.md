@@ -20,3 +20,6 @@
 ## 2026-12-18: UK self-harm admissions (OHID Fingertips)
 - England, ages 10-24, by sex, 2011/12-2023/24; 2011-13 baseline (no earlier years); 2022/23 on flagged for a recording change.
 - One shared girls-vs-boys graph script for the UK sources (code/graphs_girls_boys.R).
+
+## 2026-12-18: Canada suicide rates (Statistics Canada)
+- Ages 10-14 and 15-19 by sex, 2000-2024; change table on 2008-10, ending 2023 because 2024 is preliminary.

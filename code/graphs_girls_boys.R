@@ -9,7 +9,10 @@ GRAPHS <- list(
     small = c(ages_10_14 = " Based on very few deaths (often under 10 a year per sex), so single years jump around; read the trend, not the year-to-year changes.")),
   gbr_self_harm_admissions = list(title = "Hospital Admissions for Self-Harm (England, Ages %s)", y = "Admissions per 100,000",
     note = "Emergency hospital admissions for intentional self-harm per 100,000, age-standardised, by financial year (2019 = April 2019 to March 2020). Grey band = 2010-2015. From 2022/23 a change in how same day emergency care is recorded may lower the counts, so part of the recent fall is a recording change. Source: OHID Fingertips, indicator 90813.",
-    small = c()))
+    small = c()),
+  can_statcan_suicide = list(title = "Suicide Rate (Canada, Ages %s)", y = "Deaths per 100,000",
+    note = "Suicide deaths per 100,000, by year of death, Canada. Grey band = 2010-2015. 2024 is preliminary and may undercount deaths. Source: Statistics Canada, table 13-10-0392-01.",
+    small = c(ages_10_14 = " Based on few deaths (about 10-25 a year per sex), so single years jump around.")))
 src <- commandArgs(TRUE)[1]; G <- GRAPHS[[src]]
 S <- read_yaml_utf8(file.path(ROOT, "code", "settings.yaml"))[[src]]; b0 <- S$baseline[1]; b1 <- S$baseline[2]
 blab <- if (b0 == b1) b0 else paste0(b0, "-", substr(b1, 3, 4))
