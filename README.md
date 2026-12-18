@@ -28,7 +28,7 @@ The work flows from left to right: **raw data → code → clean data → result
 | `data/clean/` | One tidy table per source, all with the same columns, plus `all_sources.csv` with everything stacked. `us_mtf_by_grade.csv` is the MTF table with each grade separate. |
 | `code/` | All the R code (list below). |
 | `results/` | The finished tables and graphs, one folder per source. |
-| `notes/` | The source list, outcome list (with each outcome's L1/L2/L3 level), methods, the changelog, the December 2026 MTF audit, and `doc_checks.md` (where the Anglosphere doc's numbers match the rebuilt ones and where they don't). |
+| `notes/` | The source list, outcome list (with each outcome's L1/L2/L3 level), methods, the changelog, and `doc_checks.md` (where the Anglosphere doc's numbers match the rebuilt ones and where they don't). |
 
 ## The code, in the order it runs
 

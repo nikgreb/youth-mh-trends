@@ -9,7 +9,7 @@
 - Every setting is in code/settings.yaml.
 
 ## Monitoring the Future
-See the comments at the top of code/us_mtf.R for forms, items and rules. Audit of December 2026: notes/audit_mtf_2026-12/.
+See the comments at the top of code/us_mtf.R for forms, items and rules.
 
 ## YRBS
 CDC combined national high-school file, weighted with `weight`; estimates match CDC's published 2025 tables.
